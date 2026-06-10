@@ -1,0 +1,18 @@
+2026-06-03 12:51:16.572 | INFO     | __main__:main:154 - ============================================================
+2026-06-03 12:51:16.574 | INFO     | __main__:main:155 - Agente Comercial W1 — iniciando
+2026-06-03 12:51:16.574 | INFO     | __main__:main:156 - Ambiente: development
+2026-06-03 12:51:16.574 | INFO     | __main__:main:157 - ============================================================
+2026-06-03 12:51:16.578 | INFO     | core.memory:init_db:167 - Banco de dados inicializado
+2026-06-03 12:51:16.581 | INFO     | __main__:main:161 - Banco de dados inicializado
+2026-06-03 12:51:16.598 | INFO     | __main__:main:165 - Scheduler iniciado
+2026-06-03 12:51:16.599 | INFO     | __main__:main:179 - Agente comercial W1 em execução. Pressione Ctrl+C para encerrar.
+2026-06-03 12:52:33.707 | INFO     | __main__:_shutdown:172 - Sinal 2 recebido — encerrando agente...
+2026-06-03 12:52:33.710 | INFO     | __main__:main:182 - Agente encerrado com sucesso
+2026-06-03 20:05:54.166 | INFO     | __main__:main:154 - ============================================================
+2026-06-03 20:05:54.166 | INFO     | __main__:main:155 - Agente Comercial W1 — iniciando
+2026-06-03 20:05:54.166 | INFO     | __main__:main:156 - Ambiente: development
+2026-06-03 20:05:54.166 | INFO     | __main__:main:157 - ============================================================
+2026-06-03 20:05:54.169 | INFO     | core.memory:init_db:167 - Banco de dados inicializado
+2026-06-03 20:05:54.169 | INFO     | __main__:main:161 - Banco de dados inicializado
+2026-06-03 20:05:54.204 | INFO     | __main__:main:165 - Scheduler iniciado
+2026-06-03 20:05:54.204 | INFO     | __main__:main:179 - Agente comercial W1 em execução. Pressione Ctrl+C para encerrar.
